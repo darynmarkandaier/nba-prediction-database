@@ -1,0 +1,31 @@
+date,team,opponent,home,moneyline,dk_fair_prob,model_prob,edge,ev_per_100,value_flag
+2026-12-21,Brooklyn Nets,Portland Trail Blazers,1,279,0.2535,0.2893,0.0358,9.66,1
+2026-12-21,Charlotte Hornets,Philadelphia 76ers,1,104,0.4696,0.4345,-0.0351,-11.36,0
+2026-12-21,Chicago Bulls,Miami Heat,0,230,0.2912,0.2871,-0.0041,-5.26,0
+2026-12-21,Cleveland Cavaliers,New York Knicks,1,-121,0.5252,0.3476,-0.1776,-36.52,0
+2026-12-21,Denver Nuggets,Los Angeles Clippers,0,-484,0.7964,0.6953,-0.1012,-16.11,0
+2026-12-21,Indiana Pacers,Los Angeles Lakers,0,319,0.2293,0.1991,-0.0301,-16.57,0
+2026-12-21,Los Angeles Clippers,Denver Nuggets,1,372,0.2036,0.3047,0.1012,43.84,1
+2026-12-21,Los Angeles Lakers,Indiana Pacers,1,-406,0.7707,0.8009,0.0301,-0.19,0
+2026-12-21,Memphis Grizzlies,New Orleans Pelicans,0,-186,0.6248,0.6528,0.028,0.37,0
+2026-12-21,Miami Heat,Chicago Bulls,1,-281,0.7088,0.7129,0.0041,-3.34,0
+2026-12-21,Milwaukee Bucks,San Antonio Spurs,0,395,0.1941,0.0745,-0.1196,-63.11,0
+2026-12-21,Minnesota Timberwolves,Phoenix Suns,1,-338,0.7416,0.7837,0.042,1.55,1
+2026-12-21,New Orleans Pelicans,Memphis Grizzlies,1,156,0.3752,0.3472,-0.028,-11.11,0
+2026-12-21,New York Knicks,Cleveland Cavaliers,0,102,0.4748,0.6524,0.1776,31.79,1
+2026-12-21,Orlando Magic,Sacramento Kings,1,-537,0.8101,0.8771,0.067,4.04,1
+2026-12-21,Philadelphia 76ers,Charlotte Hornets,0,-124,0.5304,0.5655,0.0351,2.15,1
+2026-12-21,Phoenix Suns,Minnesota Timberwolves,0,272,0.2584,0.2163,-0.042,-19.52,0
+2026-12-21,Portland Trail Blazers,Brooklyn Nets,0,-348,0.7465,0.7107,-0.0358,-8.51,0
+2026-12-21,Sacramento Kings,Orlando Magic,0,406,0.1899,0.1229,-0.067,-37.8,0
+2026-12-21,San Antonio Spurs,Milwaukee Bucks,1,-520,0.8059,0.9255,0.1196,10.35,1
+2026-12-25,Boston Celtics,Miami Heat,1,-230,0.6698,0.6674,-0.0023,-4.24,0
+2026-12-25,Denver Nuggets,Golden State Warriors,0,-185,0.6234,0.5328,-0.0906,-17.93,0
+2026-12-25,Golden State Warriors,Denver Nuggets,1,155,0.3766,0.4672,0.0906,19.15,1
+2026-12-25,Los Angeles Lakers,Philadelphia 76ers,1,-117,0.5176,0.7385,0.2209,36.97,1
+2026-12-25,Miami Heat,Boston Celtics,0,191,0.3302,0.3326,0.0023,-3.22,0
+2026-12-25,Minnesota Timberwolves,Oklahoma City Thunder,1,-185,0.6234,0.6155,-0.0079,-5.19,0
+2026-12-25,New York Knicks,San Antonio Spurs,1,426,0.1808,0.3485,0.1676,83.3,1
+2026-12-25,Oklahoma City Thunder,Minnesota Timberwolves,0,155,0.3766,0.3845,0.0079,-1.94,0
+2026-12-25,Philadelphia 76ers,Los Angeles Lakers,0,-101,0.4824,0.2615,-0.2209,-47.96,0
+2026-12-25,San Antonio Spurs,New York Knicks,0,-620,0.8192,0.6515,-0.1676,-24.34,0
